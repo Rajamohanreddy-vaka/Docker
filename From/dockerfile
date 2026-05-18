@@ -1,1 +1,4 @@
-from redhat/ubi9
+FROM redhat/ubi9
+
+#FROM is the docker command to get the OS while building an custom image.
+#This is the first command used in a custom docker image.

@@ -1,0 +1,4 @@
+FROM almalinux
+LABEL IMAGE-FROM='almalinux' \
+      IMAGE-FOR='docker learn' \
+      SHOWS='how lable works' 
